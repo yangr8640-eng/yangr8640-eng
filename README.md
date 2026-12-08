@@ -97,7 +97,7 @@
     </picture>
   </a>
   &nbsp;
-  <a href="https://x.com/YangRui58429">
+  <a href="https://x.com/ryverseETea">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="./assets/connect-x-dark.svg" />
       <source media="(prefers-color-scheme: light)" srcset="./assets/connect-x-light.svg" />
